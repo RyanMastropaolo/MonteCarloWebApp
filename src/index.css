@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background-primary font-primary;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-background-card rounded-card shadow-card;
+    padding: 24px;
+  }
+  
+  .stat-block {
+    @apply rounded-statBlock p-5 flex flex-col gap-2;
+  }
+  
+  .btn-primary {
+    @apply bg-interactive-buttonPrimary text-interactive-buttonText rounded-button px-6 py-3 text-base font-semibold w-full flex items-center justify-center gap-2;
+  }
+  
+  .input-field {
+    @apply bg-interactive-inputBackground border-none rounded-input px-4 py-3 text-base text-text-primary;
+    transition: all 0.2s ease;
+  }
+  
+  .input-field:hover {
+    background-color: #E5E7EB;
+  }
+  
+  .label-value-pair {
+    @apply flex justify-between items-center py-3 border-b;
+    border-color: #E5E7EB;
+  }
+  
+  .slider {
+    @apply w-full h-2 rounded-full appearance-none cursor-pointer;
+  }
+  
+  .slider::-webkit-slider-thumb {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    border: 2px solid #1A1A1A;
+    cursor: pointer;
+  }
+  
+  .slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    border: 2px solid #1A1A1A;
+    cursor: pointer;
+  }
+}
+
